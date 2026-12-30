@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos | Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+   <script src="./js/theme.js"></script>
+  <script src="./js/menu.js"></script>
+<body onload="initialiser()">
+
+    <!-- Barre de navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Priso <span>dev</span></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+     </button>
+            <ul class="menu" id="menu">
+                <li><a href="./index.html">Accueil</a></li>
+                <li><a href="./about.html" class="active">À propos</a></li>
+                <li><a href="./competences.html">Compétences</a></li>
+                <li><a href="./projects.html">Projets</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+              <button id="but" type="button">Mode clair</button>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section À propos -->
+    <section class="about">
+
+        <div class="about-content">
+
+            <h1>À propos de moi</h1>
+
+            <h3>Développeuse Web Full Stack</h3>
+
+            <p>
+                Je m'appelle <strong>Priscille AHOUAVLAME</strong>, titulaire d'une licence  en
+                informatique de gestion et passionnée par le développement web.
+                J'aime concevoir des applications modernes, intuitives et
+                performantes répondant aux besoins des utilisateurs.
+            </p>
+
+            <p>
+                Au cours de ma formation, j'ai acquis des compétences en
+                HTML, CSS, JavaScript,React.js ainsi qu'en conception de bases de données et en modélisation UML.
+            </p>
+
+            <p>
+                Mon objectif est de contribuer à la transformation numérique
+                des entreprises en développant des solutions fiables,
+                sécurisées et innovantes.
+            </p>
+
+            <div class="info">
+
+                <div>
+                    <strong>Nom :</strong> Priscille AHOUAVLAME
+                </div>
+
+                <div>
+                    <strong>Email :</strong> priscilleahouavlame@email.com
+                </div>
+
+                <div>
+                    <strong>Pays :</strong> Bénin
+                </div>
+
+                <div>
+                    <strong>Statut :</strong> Disponible pour des projets
+                </div>
+
+            </div>
+
+            <a href="Mon cv.html" class="btn3">Télécharger mon CV</a>
+
+        </div>
+          <div class="about-image">
+            <img src="assets/images/img2.png"">
+        </div>
+
+    </section>
+    <section class="parcours">
+         <h1>Mon Parcour</h1>
+        <div class="parcours-layout">
+        <div>
+          <div class="parcours-etape">
+            <span class="parcours-date">2025 - 2026</span>
+            <h3><i class="fa-solid fa-laptop-code"></i> Licence en informatique de gestion</h3>
+            <p class="parcours-lieu">Spécialité développement web</p>
+            <p>Soutenance réussie. HTML, CSS, JavaScript, React, bases de données et UML.</p>
+        </div>
+
+        <div class="parcours-etape">
+            <span class="parcours-date">2026</span>
+            <h3><i class="fa-solid fa-briefcase"></i> Stage académique</h3>
+            <p class="parcours-lieu">Light Innovation</p>
+            <p>Première expérience en entreprise en informatique de gestion.</p>
+        </div>
+
+        <div class="parcours-etape">
+            <span class="parcours-date">2026</span>
+            <h3><i class="fa-solid fa-certificate"></i> Attestations</h3>
+            <p class="parcours-lieu">Entrepreneuriat numérique et commerce digital</p>
+            <p>Formations complémentaires pour comprendre le côté business du numérique.</p>
+        </div>
+            </div>
+        
+        <!-- Colonne droite : fenêtre de code -->
+        <div class="code-fenetre">
+
+            <div class="code-barre">
+                <span class="point rouge"></span>
+                <span class="point jaune"></span>
+                <span class="point vert"></span>
+                <span class="code-fichier">portfolio.html</span>
+            </div>
+
+    <div class="code-corps">
+    <div class="code-ligne"><span class="c">&lt;!-- portfolio.html --&gt;</span></div>
+    <div class="code-ligne">&lt;<span class="k">h1</span> <span class="p">class</span>=<span class="s">"text-sky-400 font-bold"</span>&gt;</div>
+    <div class="code-ligne">&nbsp;&nbsp;Priscille AHOUAVLAME</div>
+    <div class="code-ligne">&lt;/<span class="k">h1</span>&gt;</div>
+    <div class="code-ligne">&lt;<span class="k">button</span> <span class="p">id</span>=<span class="s">"contact"</span> <span class="p">class</span>=<span class="s">"bg-sky-400 px-6 py-2 rounded-full"</span>&gt;</div>
+    <div class="code-ligne">&nbsp;&nbsp;Me contacter</div>
+    <div class="code-ligne">&lt;/<span class="k">button</span>&gt;</div>
+    <div class="code-ligne">&lt;<span class="k">script</span>&gt;</div>
+    <div class="code-ligne">&nbsp;&nbsp;<span class="v">contact</span>.<span class="p">onclick</span> = () =&gt; <span class="f">alert</span>(<span class="s">"Bienvenue !"</span>);</div>
+    <div class="code-ligne">&lt;/<span class="k">script</span>&gt;<span class="curseur"></span></div>
+</div>
+
+        </div>
+    </section>
+    <!-- CE QUE JE PROPOSE -->
+<section class="propose">
+
+    <h2 class="propose-titre">Ce que <span>je propose</span></h2>
+
+    <div class="propose-grille">
+
+        <div class="propose-carte">
+            <h3>Sites et applications web</h3>
+            <p>Je conçois des sites responsives, du design jusqu'au code.</p>
+        </div>
+
+        <div class="propose-carte">
+            <h3>Interfaces soignées</h3>
+            <p>Je transforme une maquette en interface claire et agréable à utiliser.</p>
+        </div>
+
+        <div class="propose-carte">
+            <h3>Gestion et données</h3>
+            <p>Je structure les données d'une application grâce à ma formation en informatique de gestion.</p>
+        </div>
+
+    </div>
+
+</section>
+
+  <footer>
+    <div class="footer-grid">
+
+        <div>
+            <h1>Portfolio <span>Priso dev</span></h1>
+        </div>
+
+        <div class="footer-col">
+            <h4><em>Liens utiles</em> ——</h4>
+            <ul>
+                <li><a href="about.html"> À propos</a></li>
+                <li><a href="competences.html"> Compétences</a></li>
+                <li><a href="projects.html"> Projets</a></li>
+                <li><a href="contact.html"> Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <p><em>Retrouvez-moi ici</em></p>
+            <div class="footer-icons">
+                <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="mailto:priscilleahouavlame@email.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/feed/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+               <a href="https://github.com/priscille945" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <p>&copy; 2026 - Priscille AHOUAVLAME - Développement Web éco-responsable.</p>
+</footer>
+
+</body>
+</html>

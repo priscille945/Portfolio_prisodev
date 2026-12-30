@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Portfolio</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/theme.js"></script>
+  <script src="./js/menu.js"></script>
+
+</head>
+<body onload="initialiser()">
+<header>
+    <nav class="navbar">
+         
+        <div class="logo">Priso <span>dev</span></div>
+       <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+           <i class="fa-solid fa-bars"></i>
+         </button>
+        <ul class="menu" id="menu">
+            <li><a href="./index.html">Accueil</a></li>
+            <li><a href="./about.html">À propos</a></li>
+            <li><a href="./competences.html">Compétences</a></li>
+            <li><a href="./projects.html">Projets</a></li>
+            <li><a href="./contact.html" class="active">Contact</a></li>
+            <li>
+           <button id="but" type="button">Mode clair</button>
+
+</li>
+        </ul>
+
+    </nav>
+</header>
+
+<section class="contact">
+    <div class="contact-title">
+        <h1>Contactez-moi</h1>
+        <p>
+            Vous avez un projet, une opportunité de stage ou d'emploi,
+            ou simplement une question ? N'hésitez pas à me contacter.
+        </p>
+    </div>
+    <div class="contact-container">
+
+        <!-- Informations -->
+        <div class="contact-info">
+            <h2>Mes coordonnées</h2>
+            <div class="info-box">
+                <i class="fas fa-user"></i>
+                <span>Priscille AHOUAVLAME</span>
+            </div>
+
+            <div class="info-box">
+                <i class="fas fa-envelope"></i>
+                <span>priscilleahouavlame@email.com</span>
+            </div>
+
+            <div class="info-box">
+                <i class="fas fa-phone"></i>
+                <span>+2290145990022</span>
+            </div>
+
+            <div class="info-box">
+                <i class="fas fa-location-dot"></i>
+                <span>Cotonou, Bénin</span>
+            </div>
+
+            <div class="social">
+
+                <a href="#"><i class="fab fa-github"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+
+                <a href="#"><i class="fab fa-facebook"></i></a>
+
+            </div>
+
+        </div>
+
+        <!-- Formulaire -->
+
+        <form class="contact-form">
+
+            <input type="text" placeholder="Votre nom" name="nom" required>
+
+            <input type="email" placeholder="Votre email" name="email" required>
+
+            <input type="text" placeholder="Sujet" name="sujet" required>
+
+            <textarea rows="6" placeholder="Votre message" name="message" required></textarea>
+
+            <button type="submit">Envoyer le message</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer>
+    <div class="footer-grid">
+
+        <div>
+            <h1>Portfolio <span>Priso dev</span></h1>
+        </div>
+
+        <div class="footer-col">
+            <h4><em>Liens utiles</em> ——</h4>
+            <ul>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="competences.html"> Compétences</a></li>
+                <li><a href="projects.html"> Projets</a></li>
+                <li><a href="contact.html"> Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <p><em>Retrouvez-moi ici</em></p>
+            <div class="footer-icons">
+                <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="mailto:priscilleahouavlame@email.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/feed/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+               <a href="https://github.com/priscille945" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <p>&copy; 2026 - Priscille AHOUAVLAME - Développement Web éco-responsable.</p>
+</footer>
+<script>
+const form = document.querySelector('.contact-form');
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+
+  const donnees = {
+    nom: form.querySelector('[name="nom"]').value,
+    email: form.querySelector('[name="email"]').value,
+    sujet: form.querySelector('[name="sujet"]').value,
+    message: form.querySelector('[name="message"]').value,
+  };
+
+  try {
+    const reponse = await fetch('http://127.0.0.1:8000/api/contact/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(donnees),
+    });
+    const resultat = await reponse.json();
+
+    if (reponse.ok) {
+      alert(resultat.succes);
+      form.reset();
+    } else {
+      alert(resultat.erreur);
+    }
+  } catch (erreur) {
+    alert("Impossible de contacter le serveur.");
+  }
+});
+</script>
+
+
+</body>
+</html>

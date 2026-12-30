@@ -1,0 +1,114 @@
+Tu es un expert UX/UI spécialisé dans la conception de portfolios professionnels.
+
+Conçois un wireframe low-fidelity responsive d'un portfolio personnel destiné à une développeuse web.
+
+Objectif :
+Créer une interface moderne, épurée, accessible et centrée sur l'expérience utilisateur.
+
+Le portfolio comprend cinq pages.
+
+PAGE 1 : ACCUEIL
+- Header fixe
+- Logo Portfolio
+- Navigation :
+  Accueil
+  À propos
+  Compétences
+  Projets
+  Contact
+- Hero avec :
+  - Photo de profil circulaire
+  - Nom : Priscille AHOUAVLAME
+  - Titre : Développeuse Web Full Stack
+  - Description courte
+  - Bouton Voir mes projets
+  - Bouton Télécharger mon CV
+- Footer
+
+PAGE 2 : À PROPOS
+- Grande photo
+- Présentation personnelle
+- Parcours
+- Objectifs professionnels
+- Informations personnelles
+- Bouton Télécharger CV
+
+PAGE 3 : COMPÉTENCES
+Afficher les compétences sous forme de cartes.
+
+Catégorie Frontend
+✓ HTML5
+✓ CSS3
+✓ JavaScript
+✓ React
+✓ Bootstrap
+
+Catégorie Outils
+✓ Git
+✓ GitHub
+✓ VS Code
+✓ Figma
+
+Catégorie Méthodes
+✓ UML
+✓ Merise
+✓ Git Flow
+✓ Responsive Design
+
+PAGE 4 : PROJETS
+
+Présenter les projets sous forme de cartes.
+
+Projet 1
+Portfolio Professionnel
+
+Projet 2
+Application To-Do List
+
+Projet 3
+Site Web de Restaurant
+
+Chaque carte contient :
+- aperçu image
+- titre
+- description
+- technologies
+- bouton Voir
+- bouton GitHub
+
+PAGE 5 : CONTACT
+
+Disposition en deux colonnes.
+
+Colonne gauche :
+- Nom
+- Email
+- Téléphone
+- Localisation
+- Réseaux sociaux
+
+Colonne droite :
+- Champ Nom
+- Champ Email
+- Sujet
+- Message
+- Bouton Envoyer
+
+FOOTER
+
+Afficher :
+© 2026 - Priscille AHOUAVLAME
+
+Contraintes UX
+- Responsive Desktop / Tablette / Mobile
+- Grille 12 colonnes
+- Hiérarchie visuelle claire
+- Navigation simple
+- Zones de clic importantes
+- Bonne lisibilité
+- Respect des contrastes
+- Design minimaliste
+- Wireframe uniquement
+- Pas de couleurs
+- Pas d'images réelles
+- Utiliser uniquement des blocs, rectangles et placeholders.

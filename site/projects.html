@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets | Portfolio</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body onload="initialiser()">
+    <script src="./js/menu.js"></script>
+  <script src="./js/theme.js"></script>
+   <script src="./js/detail.js" defer></script>></script>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                Priso <span>dev</span>
+            </div>
+              <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+              <i class="fa-solid fa-bars"></i>
+             </button>
+            <ul class="menu" id="menu">
+
+                <li><a href="./index.html">Accueil</a></li>
+
+                <li><a href="./about.html">À propos</a></li>
+
+                <li><a href="./competences.html">Compétences</a></li>
+
+                <li><a href="./projects.html" class="active">Projets</a></li>
+
+                <li><a href="./contact.html">Contact</a></li>
+                <li>
+                <button id="but" type="button">Mode clair</button>
+</li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= SECTION PROJETS ================= -->
+
+    <section class="projects">
+        <div class="section-title">
+            <h1>Mes Projets</h1>
+
+            <p>
+                Chaque projet raconte une étape de mon évolution en développement web.
+                 De mes premières interfaces en HTML et CSS jusqu'aux applications en React, vous découvrirez 
+                 comment mes compétences se sont construites, projet après projet.
+                Découvrez quelques projets réalisés au cours de ma formation
+                et de mon parcours en développement web.
+            </p>
+
+        </div>
+        <div class="projects-grid">
+
+            <!-- Projet 1 -->
+
+            <div class="project-card">
+                <div class="project-content">
+                     <img src="assets/img3.png" alt="" class="image">
+                    <h2>Portfolio Professionnel</h2>
+                    <p>
+                        Développement d'un portfolio personnel responsive
+                        permettant de présenter mon parcours,
+                        mes compétences et mes réalisations.
+                    </p>
+                    <div class="technologies">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="buttons">
+                        <a href="#" class="btn-project" data-projet="portfolio">
+                          <i class="fas fa-info-circle"></i> Détails
+                     </a>
+                        <a href="https://github.com/priscille945" class="btn-project">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet 2 -->
+
+            <div class="project-card">
+                <div class="project-content">
+                      <img src="assets/images/img11.png" alt="" class="image">
+                    <h2>Application To-Do List</h2>
+                    <p>
+                        Une application web permettant
+                        d'ajouter, modifier, supprimer
+                        et organiser efficacement les tâches.
+                    </p>
+
+                    <div class="technologies">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="buttons">                       
+                        <a href="#" class="btn-project" data-projet="todo">
+                          <i class="fas fa-info-circle"></i> Détails
+                     </a>
+                        <a href="https://github.com/priscille945" class="btn-project">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet 3 -->
+            <div class="project-card">
+                <div class="project-content">
+                    <img src="assets/images/img6.png" alt="" class="image">
+                    <h2>Site Web de Restaurant La Kitchen d'Afrique</h2>
+                    <p>
+                        Création d'un site vitrine moderne
+                        présentant les menus,
+                        les spécialités culinaires,
+                        les réservations et les horaires.
+                    </p>
+                    <div class="technologies">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="buttons">
+                        <a href="#" class="btn-project" data-projet="kitchen">
+                          <i class="fas fa-info-circle"></i> Détails
+                     </a>
+                        <a href="https://github.com/priscille945" class="btn-project">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+          
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- Projet 4 -->
+
+            <div class="project-card">
+                <div class="project-content">
+                    <img src="assets/images/image 10.png" alt="" class="image">
+                    <h2>Event pass , un site de reservation de ticket</h2>
+                    <p>
+                     La plateforme permet la reservation de ticket des artistes pour assister à leur concert.
+                     Mais cette plateforme est concut dans le contexte europenne.
+                    </p>
+                    <div class="technologies">
+                        <span>HTML5</span>
+                        <span>CSS</span>
+                        <span>MYSQL</span>
+                    </div>
+                    <div class="buttons">
+                        <a href="#" class="btn-project" data-projet="eventpass">
+                          <i class="fas fa-info-circle"></i> Détails
+                     </a>
+                        <a href="https://github.com/priscille945" class="btn-project">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet 5 -->
+            <div class="project-card">
+                <div class="project-content">
+                    <img src="assets/images/image 11.png" alt="" class="image">
+                    <h2> site web Dynamic QR & Tracking System</h2>
+                    <p>
+                       Cette plateforme permet de créer et gérer des QR Codes dynamiques modifiables à tout moment, tout en assurant
+                        le suivi des scans et la consultation des statistiques depuis un tableau de bord.
+                    </p>
+                    <div class="technologies">
+                        <span>PHP</span>
+                        <span>laravel</span>
+                         <span>Boostrap</span>
+                    </div>
+
+                    <div class="buttons">
+                        <a href="#" class="btn-project" data-projet="qr">
+                          <i class="fas fa-info-circle"></i> Détails
+                     </a>
+                        <a href="https://github.com/priscille945" class="btn-project">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+             <!-- Projet 6 -->
+
+           <div class="project-card">
+                <div class="project-content">
+                   <img src="assets/images/img8.png" alt="" class="image">
+                    <h2>PHAROS Bénin ,un site de reservation hôtelières</h2>
+                    <p>
+                       Cet projet fut mon thème de soutenace pour la licence .Cette plateforme permet la mise en relation entre  l'hôtelier et le voyageur.Elle permet au voyageur de reserver
+                        facilemnt des chambres en tout securité,quant à l'hôtelier il gagne de visibilité grace à cette plateforme
+                        et ameliore également leur produit ou services.
+                    </p>
+                    <div class="technologies">
+                        <span>HTML5</span>
+                        <span>tailwincss</span>
+                        <span>JavaScript</span>
+                        <span>REACT.js</span>
+                        <span>DJANGO</span>
+                    </div>
+                    <div class="buttons">
+                        <a href="#" class="btn-project" data-projet="pharos">
+                          <i class="fas fa-info-circle"></i> Détails
+                     </a>
+                        <a href="https://github.com/priscille945" class="btn-project">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet 7 -->
+            <div class="project-card">
+                <div class="project-content">
+                     <img src="assets/images/img7.png" alt="" class="image">
+                     <h2>un site de transport de marchandise au Bénin "BeninTransport"</h2>
+
+                    <p>
+                       Cette plateforme permet la mise en relation entre le transporteur et le client.Elle permet au client de touver rapitement
+                       de moyens de transport pour livrer des marchandises.Le transporteur gagne de visiblilité à travers ce platteforme et mène ces activités sans ambiguité.
+            
+                    </p>
+
+                    <div class="technologies">
+
+                        <span>HTML5</span>
+                        <span>tailwincss</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                    </div>
+
+                    <div class="buttons">
+                        <a href="#" class="btn-project" data-projet="transport">
+                          <i class="fas fa-info-circle"></i> Détails
+                     </a>
+
+                        <a href="https://github.com/priscille945" class="btn-project">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+        </div>
+              
+             <!-- Projet 8 -->
+            <div class="project-card">
+                <div class="project-content">
+                    <img src="assets/images/img9.png" alt="" class="image"> 
+                    <h2>Monbudget+</h2>
+
+                    <p>
+                    
+                  cette plateforme permet à tout individeu ayant un job ou travail de bien gerer son remuneration
+                    </p>
+
+                    <div class="technologies">
+
+                        <span>HTML5</span>
+                        <span>tailwincss</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                    </div>
+
+                    <div class="buttons">
+                        <a href="#" class="btn-project" data-projet="monbudget">
+                          <i class="fas fa-info-circle"></i> Détails
+                     </a>
+
+                        <a href="https://github.com/priscille945" class="btn-project">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+
+                  </div>
+                  </div>
+                  <!-- Projet 9 -->
+
+            <div class="project-card">
+                <div class="project-content">
+                     <img src="assets/images/img5.png" alt="" class="image">
+                    <h2> Le site de gestion de supermarché</h2>
+
+                    <p>
+                       Cette plateforme permet de gerer un supermarché en ligne ,autrement dire le personnel pourra 
+                       controler les entré et sortie  par le biais de ce site.
+                    </p>
+
+                    <div class="technologies">
+
+                        <span>HTML5</span>
+                        <span>BOOSTRAP</span>
+                        <span>JavaScript</span>
+
+                    </div>
+
+                    <div class="buttons">
+                        <a href="#" class="btn-project" data-projet="supermarche">
+                          <i class="fas fa-info-circle"></i> Détails
+                     </a>
+
+                        <a href="https://github.com/priscille945" class="btn-project">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+            
+            
+        </div>
+
+    </section>
+        <!-- ================= MODALE DÉTAILS  ================= -->
+    <div class="modale" id="modale" aria-hidden="true">
+        <div class="modale-boite" role="dialog" aria-modal="true" aria-labelledby="modale-titre">
+
+            <button class="modale-fermer" id="modale-fermer" aria-label="Fermer">&times;</button>
+
+            <img id="modale-image" class="modale-image" alt="">
+
+            <h2 id="modale-titre"></h2>
+            <p id="modale-description"></p>
+
+            <h3>Fonctionnalités</h3>
+            <ul id="modale-liste"></ul>
+
+            <h3>Technologies utilisées</h3>
+            <div class="modale-tags" id="modale-tags"></div>
+
+        </div>
+    </div>
+</body>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+    <div class="footer-grid">
+
+        <div>
+            <h1>Portfolio <span>Priso dev</span></h1>
+        </div>
+
+        <div class="footer-col">
+            <h4><em>Liens utiles</em> ——</h4>
+            <ul>
+                <li><a href="about.html"> À propos</a></li>
+                <li><a href="competences.html"> Compétences</a></li>
+                <li><a href="projects.html"> Projets</a></li>
+                <li><a href="contact.html"> Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <p><em>Retrouvez-moi ici</em></p>
+            <div class="footer-icons">
+                <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="mailto:priscilleahouavlame@email.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/feed/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+               <a href="https://github.com/priscille945" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <p>&copy; 2026 - Priscille AHOUAVLAME - Développement Web éco-responsable.</p>
+</footer>
+</body>
+
+</html>
